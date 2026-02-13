@@ -21,7 +21,6 @@ dependencies.lock
 *.mp4
 *.avi
 *.mov
-Report/
 # Python
 __pycache__/
 *.py[cod]
