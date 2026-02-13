@@ -1,0 +1,31 @@
+# Thư mục Build & Output
+build/
+/build*/
+# Cấu hình SDK của ESP-IDF
+sdkconfig
+sdkconfig.old
+# Quản lý Components
+managed_components/
+dependencies.lock
+# Các file hệ thống & Editor
+.DS_Store
+.vscode/
+.idea/
+*.code-workspace
+# Các file tạm và Log
+*.log
+*.map
+*.elf
+*.bin
+*.hex
+*.mp4
+*.avi
+*.mov
+Report/
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+.vscode
